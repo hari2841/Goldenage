@@ -1,0 +1,21 @@
+name = "golden-age-books"
+main = "src/worker.js"
+compatibility_date = "2026-12-31"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = ["/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "golden-age-books"
+database_id = "replace-with-your-d1-database-id"
+
+[[r2_buckets]]
+binding = "PDFS"
+bucket_name = "golden-age-books"
+
+[ai]
+binding = "AI"
